@@ -1,0 +1,14 @@
+# Generated release artifacts and staging.
+/build/
+*.vsix
+*.sha256
+node_modules/
+
+# Local state and credentials.
+.env
+*.log
+
+# Editor / OS noise.
+.DS_Store
+*.swp
+__pycache__/
